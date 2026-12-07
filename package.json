@@ -1,6 +1,6 @@
 {
   "name": "shield-vision",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Client-side privacy masking for faces and license plates with TensorFlow.js.",
   "main": "./dist/shield-vision.umd.cjs",
   "module": "./dist/shield-vision.es.mjs",
@@ -34,8 +34,8 @@
   "license": "ISC",
   "devDependencies": {
     "typescript": "^6.0.3",
-    "vite": "^8.0.9",
-    "vite-plugin-dts": "^4.5.4"
+    "vite": "^8.4.1",
+    "vite-plugin-dts": "^5.1.2"
   },
   "dependencies": {
     "@tensorflow-models/blazeface": "^0.1.0",
